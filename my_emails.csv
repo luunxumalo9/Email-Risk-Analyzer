@@ -1,0 +1,11 @@
+id,sender,subject,body,attachment,expected
+1,greenfield.example,Sports day,Sports day is on 12 February. Details: http://greenfield.example/sports,,safe
+2,orders.shopkart.example,Order shipped,Your order is on the way: http://shopkart.example/orders/100,,safe
+3,library.greenfield.example,Library hours,The library opens at 9 next week.,,safe
+4,trackpost.example,Parcel delivered,Your parcel was delivered to reception.,,safe
+5,cloudbox.example,Storage report,You used 2 GB of your storage this month.,,safe
+6,examp1ebank.example,Account blocked,Your account is blocked. Send your OTP immediately.,,suspicious
+7,quickpay-rewards.example,You have won,Claim your cashback prize at http://bit.ly/abc123,,suspicious
+8,mail.example,Unpaid invoice,Open the attached invoice and enable editing.,invoice.zip,suspicious
+9,trackpost.example.parcel-fee.example,Delivery fee,Pay the fee at http://198.51.100.9/pay,,suspicious
+10,mail.example,Are you free,I am busy. Please buy gift cards and send me the codes.,,suspicious
